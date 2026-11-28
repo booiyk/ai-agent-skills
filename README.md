@@ -23,7 +23,7 @@ ai-agent-skills/
 │   └── schema/
 │       └── skills-schema.json    # JSON Schema format SKILL.md
 └── skills/
-    ├── TEMPLATE.md               # Template skill baru
+    ├── template/                  # Template skill baru
     ├── makefun/                  # Entri bounty make.fun
     ├── research/                 # Cari + ringkas berita/riset/harga
     ├── web-check/                # Ambil & ringkas halaman web

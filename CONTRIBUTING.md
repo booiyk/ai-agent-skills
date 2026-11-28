@@ -4,7 +4,7 @@ Panduan menambah dan mengelola skill di repo ini.
 
 ## Cara menambah skill
 
-1. Salin `skills/TEMPLATE.md` menjadi `skills/<nama-skill>/SKILL.md`.
+1. Salin folder `skills/template/` menjadi `skills/<nama-skill>/`, lalu isi `SKILL.md` di dalamnya.
 2. Isi `name`, `version`, `description` di frontmatter, lalu isi
    `Kapan`, `Langkah`, `CLI`, `Contoh`, `Batasan`, `Referensi` di body.
 3. Jangan simpan hasil generate / `dist` / `node_modules` / file sensitif.
